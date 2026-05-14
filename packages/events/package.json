@@ -1,0 +1,13 @@
+{
+  "name": "@seclore/events",
+  "version": "4.0.0",
+  "private": false,
+  "description": "Event bus for cross-module communication (POC publisher; intentionally behind BOM)",
+  "main": "src/index.js",
+  "dependencies": {
+    "@seclore/logger": "2.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

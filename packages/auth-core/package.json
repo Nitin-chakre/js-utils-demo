@@ -1,0 +1,14 @@
+{
+  "name": "@seclore/auth-core",
+  "version": "1.5.0",
+  "private": false,
+  "description": "Authentication primitives (POC publisher)",
+  "main": "src/index.js",
+  "dependencies": {
+    "@seclore/http-client": "3.0.1",
+    "@seclore/logger": "2.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

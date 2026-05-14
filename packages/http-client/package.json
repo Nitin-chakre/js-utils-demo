@@ -1,0 +1,13 @@
+{
+  "name": "@seclore/http-client",
+  "version": "3.0.1",
+  "private": false,
+  "description": "HTTP client wrapper with retries and auth hooks (POC publisher)",
+  "main": "src/index.js",
+  "dependencies": {
+    "@seclore/logger": "2.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

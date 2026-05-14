@@ -1,0 +1,10 @@
+{
+  "name": "@seclore/utils",
+  "version": "1.1.0",
+  "private": false,
+  "description": "Generic utility helpers (POC publisher)",
+  "main": "src/index.js",
+  "publishConfig": {
+    "access": "public"
+  }
+}

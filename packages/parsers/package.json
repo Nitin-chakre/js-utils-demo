@@ -1,0 +1,13 @@
+{
+  "name": "@seclore/parsers",
+  "version": "2.0.0",
+  "private": false,
+  "description": "Content parsers (POC publisher)",
+  "main": "src/index.js",
+  "dependencies": {
+    "@seclore/utils": "1.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

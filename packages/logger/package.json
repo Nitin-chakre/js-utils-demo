@@ -1,0 +1,10 @@
+{
+  "name": "@seclore/logger",
+  "version": "2.1.0",
+  "private": false,
+  "description": "Structured logging for Seclore JS/TS apps (POC publisher)",
+  "main": "src/index.js",
+  "publishConfig": {
+    "access": "public"
+  }
+}

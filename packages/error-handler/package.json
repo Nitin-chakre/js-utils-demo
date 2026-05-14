@@ -1,0 +1,13 @@
+{
+  "name": "@seclore/error-handler",
+  "version": "1.0.3",
+  "private": false,
+  "description": "Centralised error normalisation and reporting (POC publisher)",
+  "main": "src/index.js",
+  "dependencies": {
+    "@seclore/logger": "2.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
